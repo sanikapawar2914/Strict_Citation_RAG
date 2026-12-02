@@ -1,0 +1,730 @@
+{
+    "summary": {
+        "total_questions": 12,
+        "passed": 10,
+        "failed": 2,
+        "execution_errors": 0,
+        "overall_pass_rate": 83.33,
+        "answerable_pass_rate": 75.0,
+        "trap_refusal_rate": 100.0,
+        "average_latency_seconds": 57.614
+    },
+    "results": [
+        {
+            "question_id": 1,
+            "question": "What are the four core functions of NIST AI RMF?",
+            "type": "answerable",
+            "expected_keywords": [
+                "govern",
+                "map",
+                "measure",
+                "manage"
+            ],
+            "expected_source": "nist.ai.100-1.pdf",
+            "answer": "The four core functions of NIST AI RMF are GOVERN, MAP, MEASURE, and MANAGE. [nist.ai.100-1.pdf, PDF page 46]",
+            "retrieved_sources": [
+                {
+                    "chunk_id": "chunk_214",
+                    "source": "nist.ai.100-1.pdf",
+                    "page": 25,
+                    "section": "Page 25",
+                    "score": 0.8393,
+                    "text": "NIST AI 100-1                                                  AI RMF 1.0\n\nPart 2: Core and Profiles\n\n\n5.  AI RMF Core\n\nThe AI RMF Core provides outcomes and actions that enable dialogue, understanding, and\nactivities to manage AI risks and responsibly develop trustworthy AI systems. As illus-\ntrated in Figure 5, the Core is composed of four functions: GOVERN, MAP, MEASURE,\nand MANAGE. Each of these high-level functions is broken down into categories and sub-\ncategories. Categories and subcategories are subdivided into specific actions and outcomes.\nActions do not constitute a checklist, nor are they necessarily an ordered set of steps.\n\n\n\n\n\nFig. 5. Functions organize AI risk management activities at their highest level to govern, map,\nmeasure, and manage AI risks. Governance is designed to be a cross-cutting function to inform\nand be infused throughout the other three functions.\n\n\nRisk management should be continuous, timely, and performed throughout the AI system\nlifecycle dimensions. AI RMF Core functions should be carried out in a way that reflects\ndiverse and multidisciplinary perspectives, potentially including the views of AI actors out-\nside the organization. Having a diverse team contributes to more open sharing of ideas and\nassumptions about purposes and functions of the technology being designed, developed,\n\n\n                                                                                   Page 20"
+                },
+                {
+                    "chunk_id": "chunk_256",
+                    "source": "nist.ai.100-1.pdf",
+                    "page": 47,
+                    "section": "Page 47",
+                    "score": 0.8129,
+                    "text": "NIST AI 100-1                                                  AI RMF 1.0\n\nAppendix D:\nAttributes of the AI RMF\n\nNIST described several key attributes of the AI RMF when work on the Framework first\nbegan. These attributes have remained intact and were used to guide the AI RMF’s devel-\nopment. They are provided here as a reference.\n\nThe AI RMF strives to:\n\n   1. Be risk-based, resource-efficient, pro-innovation, and voluntary.\n   2. Be consensus-driven and developed and regularly updated through an open, trans-\n      parent process. All stakeholders should have the opportunity to contribute to the AI\n    RMF’s development.\n   3. Use clear and plain language that is understandable by a broad audience, including\n      senior executives, government officials, non-governmental organization leadership,\n     and those who are not AI professionals – while still of sufficient technical depth to\n     be useful to practitioners. The AI RMF should allow for communication of AI risks\n      across an organization, between organizations, with customers, and to the public at\n       large.\n   4. Provide common language and understanding to manage AI risks. The AI RMF\n      should offer taxonomy, terminology, definitions, metrics, and characterizations for\n     AI risk.\n   5. Be easily usable and fit well with other aspects of risk management. Use of the\n     Framework should be intuitive and readily adaptable as part of an organization’s\n      broader risk management strategy and processes. It should be consistent or aligned\n      with other approaches to managing AI risks.\n   6. Be useful to a wide range of perspectives, sectors, and technology domains. The AI\n   RMF should be universally applicable to any AI technology and to context-specific\n      use cases.\n   7. Be outcome-focused and non-prescriptive. The Framework"
+                },
+                {
+                    "chunk_id": "chunk_183",
+                    "source": "nist.ai.100-1.pdf",
+                    "page": 8,
+                    "section": "Page 8",
+                    "score": 0.8046,
+                    "text": "NIST AI 100-1                                                  AI RMF 1.0\n\n\nvalid and reliable, safe, secure and resilient, accountable and transparent, explainable and\ninterpretable, privacy enhanced, and fair with their harmful biases managed.\n\nPart 2 comprises the “Core” of the Framework. It describes four specific functions to help\norganizations address the risks of AI systems in practice. These functions – GOVERN,\nMAP, MEASURE, and MANAGE – are broken down further into categories and subcate-\ngories. While GOVERN applies to all stages of organizations’ AI risk management pro-\ncesses and procedures, the MAP, MEASURE, and MANAGE functions can be applied in AI\nsystem-specific contexts and at specific stages of the AI lifecycle.\n\nAdditional resources related to the Framework are included in the AI RMF Playbook,\nwhich is available via the NIST AI RMF website:\nhttps://www.nist.gov/itl/ai-risk-management-framework.\n\nDevelopment of the AI RMF by NIST in collaboration with the private and public sec-\ntors is directed and consistent with its broader AI efforts called for by the National AI\nInitiative Act of 2020, the National Security Commission on Artificial Intelligence recom-\nmendations, and the Plan for Federal Engagement in Developing Technical Standards and\nRelated Tools. Engagement with the AI community during this Framework’s development\n– via responses to a formal Request for Information, three widely attended workshops,\npublic comments on a concept paper and two drafts of the Framework, discussions at mul-\ntiple public forums, and many small group meetings – has informed development of the AI\nRMF 1.0 as well as AI research and development and evaluation conducted by NIST and\nothers. Priority research and additional"
+                },
+                {
+                    "chunk_id": "chunk_175",
+                    "source": "nist.ai.100-1.pdf",
+                    "page": 2,
+                    "section": "Page 2",
+                    "score": 0.7678,
+                    "text": "NIST AI 100-1\n\n\n\nArtificial Intelligence Risk Management\n           Framework (AI RMF 1.0)\n\n\n\n\n\n                                    This publication is available free of charge from:\n                                                https://doi.org/10.6028/NIST.AI.100-1\n\n\n\n\n\n                                                                    January 2023\n\n\n\n\n\n                                                                    U.S. Department of Commerce\n                                                             Gina M. Raimondo, Secretary\n\n                                                       National Institute of Standards and Technology\n     Laurie E. Locascio, NIST Director and Under Secretary of Commerce for Standards and Technology"
+                },
+                {
+                    "chunk_id": "chunk_254",
+                    "source": "nist.ai.100-1.pdf",
+                    "page": 46,
+                    "section": "Page 46",
+                    "score": 0.7602,
+                    "text": "NIST AI 100-1                                                  AI RMF 1.0\n\n\n   4. Presenting AI system information to humans is complex. Humans perceive and\n      derive meaning from AI system output and explanations in different ways, reflecting\n      different individual preferences, traits, and skills.\n\n\nThe GOVERN function provides organizations with the opportunity to clarify and define\nthe roles and responsibilities for the humans in the Human-AI team configurations and\nthose who are overseeing the AI system performance. The GOVERN function also creates\nmechanisms for organizations to make their decision-making processes more explicit, to\nhelp counter systemic biases.\n\nThe MAP function suggests opportunities to define and document processes for operator\nand practitioner proficiency with AI system performance and trustworthiness concepts, and\nto define relevant technical standards and certifications. Implementing MAP function cat-\negories and subcategories may help organizations improve their internal competency for\nanalyzing context, identifying procedural and system limitations, exploring and examining\nimpacts of AI-based systems in the real world, and evaluating decision-making processes\nthroughout the AI lifecycle.\n\nThe GOVERN and MAP functions describe the importance of interdisciplinarity and demo-\ngraphically diverse teams and utilizing feedback from potentially impacted individuals and\ncommunities. AI actors called out in the AI RMF who perform human factors tasks and\nactivities can assist technical teams by anchoring in design and development practices to\nuser intentions and representatives of the broader AI community, and societal values. These\nactors further help to incorporate context-specific norms and values in system design and\nevaluate end user experiences – in conjunction with AI systems.\n\nAI risk management approaches for human-AI configurations will be augmented by on-\ngoing research and evaluation. For example, the degree to which humans are empowered\nand incentivized to challenge AI system output requires further studies. Data about the fr"
+                }
+            ],
+            "latency_seconds": 69.567,
+            "evaluation": {
+                "keyword_match": true,
+                "citation_match": true,
+                "retrieval_match": true,
+                "passed": true
+            },
+            "error": null
+        },
+        {
+            "question_id": 2,
+            "question": "What is the minimum paid-up capital required for Universal Banks according to the RBI handbook?",
+            "type": "answerable",
+            "expected_keywords": [
+                "1000",
+                "crore"
+            ],
+            "expected_source": "RBI-HandbookofRegulations.pdf",
+            "answer": "The minimum paid-up capital required for Universal Banks is 1,000 crore. [RBI-HandbookofRegulations.pdf, PDF page 8, II.1 LICENSING OF BANKS]",
+            "retrieved_sources": [
+                {
+                    "chunk_id": "chunk_362",
+                    "source": "RBI-HandbookofRegulations.pdf",
+                    "page": 8,
+                    "section": "II.1 LICENSING OF BANKS",
+                    "score": 0.7609,
+                    "text": "Section: II.1 LICENSING OF BANKS\nRow: 1. Paid-up/ Net worth (or other important conditions)\nColumn: Commercial Banks - Universal Banks\nValue: `1,000 crore"
+                },
+                {
+                    "chunk_id": "chunk_922",
+                    "source": "RBI-HandbookofRegulations.pdf",
+                    "page": 45,
+                    "section": "IV.8 CAPITAL ADEQUACY AND PROVISIONING REQUIREMENTS FOR RBI REGULATED ENTITIES",
+                    "score": 0.757,
+                    "text": "Section: IV.8 CAPITAL ADEQUACY AND PROVISIONING REQUIREMENTS FOR RBI REGULATED ENTITIES\nRow: \nColumn: Minimum requirements (%) - CRAR\nValue: 12"
+                },
+                {
+                    "chunk_id": "chunk_889",
+                    "source": "RBI-HandbookofRegulations.pdf",
+                    "page": 45,
+                    "section": "IV.8 CAPITAL ADEQUACY AND PROVISIONING REQUIREMENTS FOR RBI REGULATED ENTITIES",
+                    "score": 0.7555,
+                    "text": "Section: IV.8 CAPITAL ADEQUACY AND PROVISIONING REQUIREMENTS FOR RBI REGULATED ENTITIES\nRow: 1\nColumn: Minimum requirements (%) - CET1\nValue: 5.5 8"
+                },
+                {
+                    "chunk_id": "chunk_901",
+                    "source": "RBI-HandbookofRegulations.pdf",
+                    "page": 45,
+                    "section": "IV.8 CAPITAL ADEQUACY AND PROVISIONING REQUIREMENTS FOR RBI REGULATED ENTITIES",
+                    "score": 0.7507,
+                    "text": "Section: IV.8 CAPITAL ADEQUACY AND PROVISIONING REQUIREMENTS FOR RBI REGULATED ENTITIES\nRow: 3\nColumn: Minimum requirements (%) - CET1\nValue: 6"
+                },
+                {
+                    "chunk_id": "chunk_893",
+                    "source": "RBI-HandbookofRegulations.pdf",
+                    "page": 45,
+                    "section": "IV.8 CAPITAL ADEQUACY AND PROVISIONING REQUIREMENTS FOR RBI REGULATED ENTITIES",
+                    "score": 0.7507,
+                    "text": "Section: IV.8 CAPITAL ADEQUACY AND PROVISIONING REQUIREMENTS FOR RBI REGULATED ENTITIES\nRow: 2\nColumn: Regulated Entity\nValue: Small Finance Banks (SFBs)"
+                }
+            ],
+            "latency_seconds": 16.206,
+            "evaluation": {
+                "keyword_match": true,
+                "citation_match": true,
+                "retrieval_match": true,
+                "passed": true
+            },
+            "error": null
+        },
+        {
+            "question_id": 3,
+            "question": "What is the minimum paid-up capital required for Small Finance Banks according to the RBI handbook?",
+            "type": "answerable",
+            "expected_keywords": [
+                "300",
+                "crore"
+            ],
+            "expected_source": "RBI-HandbookofRegulations.pdf",
+            "answer": "I cannot answer this based on the provided documents.",
+            "retrieved_sources": [
+                {
+                    "chunk_id": "chunk_893",
+                    "source": "RBI-HandbookofRegulations.pdf",
+                    "page": 45,
+                    "section": "IV.8 CAPITAL ADEQUACY AND PROVISIONING REQUIREMENTS FOR RBI REGULATED ENTITIES",
+                    "score": 0.7805,
+                    "text": "Section: IV.8 CAPITAL ADEQUACY AND PROVISIONING REQUIREMENTS FOR RBI REGULATED ENTITIES\nRow: 2\nColumn: Regulated Entity\nValue: Small Finance Banks (SFBs)"
+                },
+                {
+                    "chunk_id": "chunk_889",
+                    "source": "RBI-HandbookofRegulations.pdf",
+                    "page": 45,
+                    "section": "IV.8 CAPITAL ADEQUACY AND PROVISIONING REQUIREMENTS FOR RBI REGULATED ENTITIES",
+                    "score": 0.7638,
+                    "text": "Section: IV.8 CAPITAL ADEQUACY AND PROVISIONING REQUIREMENTS FOR RBI REGULATED ENTITIES\nRow: 1\nColumn: Minimum requirements (%) - CET1\nValue: 5.5 8"
+                },
+                {
+                    "chunk_id": "chunk_895",
+                    "source": "RBI-HandbookofRegulations.pdf",
+                    "page": 45,
+                    "section": "IV.8 CAPITAL ADEQUACY AND PROVISIONING REQUIREMENTS FOR RBI REGULATED ENTITIES",
+                    "score": 0.7612,
+                    "text": "Section: IV.8 CAPITAL ADEQUACY AND PROVISIONING REQUIREMENTS FOR RBI REGULATED ENTITIES\nRow: 2\nColumn: Minimum requirements (%) - CET1\nValue: 6"
+                },
+                {
+                    "chunk_id": "chunk_922",
+                    "source": "RBI-HandbookofRegulations.pdf",
+                    "page": 45,
+                    "section": "IV.8 CAPITAL ADEQUACY AND PROVISIONING REQUIREMENTS FOR RBI REGULATED ENTITIES",
+                    "score": 0.7612,
+                    "text": "Section: IV.8 CAPITAL ADEQUACY AND PROVISIONING REQUIREMENTS FOR RBI REGULATED ENTITIES\nRow: \nColumn: Minimum requirements (%) - CRAR\nValue: 12"
+                },
+                {
+                    "chunk_id": "chunk_913",
+                    "source": "RBI-HandbookofRegulations.pdf",
+                    "page": 45,
+                    "section": "IV.8 CAPITAL ADEQUACY AND PROVISIONING REQUIREMENTS FOR RBI REGULATED ENTITIES",
+                    "score": 0.7611,
+                    "text": "Section: IV.8 CAPITAL ADEQUACY AND PROVISIONING REQUIREMENTS FOR RBI REGULATED ENTITIES\nRow: 5\nColumn: Minimum requirements (%) - CET1\nValue: 5.5"
+                }
+            ],
+            "latency_seconds": 15.599,
+            "evaluation": {
+                "keyword_match": false,
+                "citation_match": false,
+                "retrieval_match": true,
+                "passed": false
+            },
+            "error": null
+        },
+        {
+            "question_id": 4,
+            "question": "What was TCS consolidated revenue from operations for the year ended March 31, 2026?",
+            "type": "answerable",
+            "expected_keywords": [
+                "267021",
+                "crore"
+            ],
+            "expected_source": "Consolidated and Standalone.pdf",
+            "answer": "TCS consolidated revenue from operations for the year ended March 31, 2026 was 267,021 crore. [Consolidated and Standalone.pdf, PDF page 1]",
+            "retrieved_sources": [
+                {
+                    "chunk_id": "chunk_119",
+                    "source": "Consolidated and Standalone.pdf",
+                    "page": 1,
+                    "section": "Page 1",
+                    "score": 0.7685,
+                    "text": "TATA CONSULTANCY SERVICES LIMITED\n                                 Registered Office: 9th Floor, Nirmal Building, Nariman Point, Mumbai 400 021\n                                                         CIN: L22210MH1995PLC084781\n                                    Tel: +91 22 6778 9595 e-mail: investor.relations@tcs.com Website: www.tcs.com\n\n                                    Audited Consolidated Statement of Financial Results\n                                                                                                                                                                                            (  crore)\n                                                                            Three months ended                    Year ended\n                                                             March 31,   December 31,   March 31,    March 31,    March 31,\n                                                                 2026         2025         2025         2026         2025\n\nRevenue from operations                                                 70,698        67,087        64,479       267,021      2,55,324\nOther income                                                          757         1,118         1,028         4,402         3,962\nTOTAL INCOME                                                            71,455        68,205        65,507       271,423      2,59,286\nExpenses\n Employee benefit expenses                                             40,143        38,530        36,762       154,994      1,45,788\n  Cost of equipment and software licences                                  1,444         1,262         2,748         4,399        11,648\n  Finance costs                                                        265          538          227         1,227          796\n  Depreciation and amortisation expense                                   1,406         1,380         1,379         5,560         5,242\n  Other expenses                                                           9,835         9,026         7,989        35,230        30,481\nTOTAL EXPENSES                                                          53,093        50,736        49,105       201,410       193,955\nPROFIT BEFORE EXCEPTIONAL ITEMS AND TAX                                18,362        17,469        16,402        70,013        65,331\nExceptional items\n  Re-structuring expenses (Refer note 3)                                                            -          253                    -         1,388                    -\n  Statutory"
+                },
+                {
+                    "chunk_id": "chunk_139",
+                    "source": "Consolidated and Standalone.pdf",
+                    "page": 8,
+                    "section": "Page 8",
+                    "score": 0.7509,
+                    "text": "TATA CONSULTANCY SERVICES LIMITED\n                                       Registered Office: 9th Floor, Nirmal Building, Nariman Point, Mumbai 400 021\n                                                            CIN: L22210MH1995PLC084781\n                                           Tel: +91 22 6778 9595 e-mail: investor.relations@tcs.com Website: www.tcs.com\n\n                                        Audited Standalone Statement of Financial Results\n                                                                                                                                                                                                        (  crore)\n                                                                               Three months ended                      Year ended\n                                                              March 31,   December 31,    March 31,     March 31,     March 31,\n                                                                     2026          2025          2025         2026         2025\n\nRevenue from operations                                                        58,052         55,567         54,136        2,20,938        2,14,853\nOther income                                                                     3,516           2,049          1,922         10,036          9,642\nTOTAL INCOME                                                               61,568         57,616         56,058       2,30,974       2,24,495\nExpenses\n  Employee benefit expenses                                                     28,630         27,842         27,215        1,12,142        1,07,300\n  Cost of equipment and software licences                                           1,118           960          2,673          3,476         11,372\n  Finance costs                                                              238           512          201          1,124          703\n  Depreciation and amortisation expense                                         944           1,102          1,118          4,288          4,220\n  Other expenses                                                               12,174         11,071         10,179         43,071         38,252\nTOTAL EXPENSES                                                              43,104         41,487         41,386       1,64,101       1,61,847\nPROFIT BEFORE EXCEPTIONAL ITEMS AND TAX                                    18,464         16,129         14,672         66,873         62,648\nExceptional items\n  Re-structuring expenses (Refer note 3)                                                                        -            79                    -"
+                },
+                {
+                    "chunk_id": "chunk_135",
+                    "source": "Consolidated and Standalone.pdf",
+                    "page": 6,
+                    "section": "Page 6",
+                    "score": 0.6752,
+                    "text": "Annexure I\n                                       TATA CONSULTANCY SERVICES LIMITED\n                                            Audited Consolidated Statement of Cash Flows\n                                                                                                                                                                                   (  crore)\n\n                                                                                                           Year ended\n                                                                                          March 31,      March 31,\n                                                                                               2026          2025\nCASH FLOWS FROM OPERATING ACTIVITIES\nProfit for the year                                                                                           49,454          48,797\nAdjustments for:\nDepreciation and amortisation expense                                                                      5,560           5,242\nBad debts and advances written off, allowance for expected credit losses and doubtful advances             184           128\nProvision towards legal claim                                                                                1,010                      -\nProvision towards Re-structuring expenses                                                               120                      -\nTax expense                                                                                               16,033          16,534\nNet gain on lease modification                                                                                    (110)              (15)\nNet gain on sub-lease                                                                                                           (8)                      -\nUnrealised foreign exchange gain                                                                                 (176)                (1)\nNet gain on disposal of property, plant and equipment                                                               (17)              (20)\nNet gain on disposal / fair valuation of investments                                                              (701)            (269)\nNet gain on fair valuation of call option                                                                                (17)                      -\nTransaction cost on incorporation of subsidiary                                                           18                      -\nInterest income                                                                                                      (3,854)          (3,296)\nDividend income                                                                                                         (35)              (43)\nFinance costs                                                                                                 1,227           796\nOperating profit before working capital changes                                                                 68,688          67,853\nNet change in\nInventories                                                                                                                        (8)             7\nTrade receivables\n  Billed                                                                                                               (4,778)          (5,519)\n  Unbilled                                                                                                          (470)           291\nLoans and other financial assets                                                                       197            (738)\nOther assets                                                                                          837          (2,552)\nTrade payables                                                                                                      (1,105)           3,718\nUnearned and deferred revenue                                                                        320           395\nOther financial liabilities                                                                                    2,814            (119)\nOther liabilities and provisions                                                                                         (17)           1,158\nCash flows generated from operations                                                                         66,478          64,494\nTaxes"
+                },
+                {
+                    "chunk_id": "chunk_123",
+                    "source": "Consolidated and Standalone.pdf",
+                    "page": 2,
+                    "section": "Page 2",
+                    "score": 0.6751,
+                    "text": "TATA CONSULTANCY SERVICES LIMITED\n                                         Audited Consolidated Segment Information\n                                                                                                                                                                                                      (  crore)\n                                                                         Three months ended                          Year ended\n                                                       March 31,     December 31,     March 31,      March 31,      March 31,\n                                                             2026           2025           2025           2026           2025\n\nSEGMENT REVENUE\nBanking, Financial Services and Insurance                                   27,021          25,889          24,257         1,03,363           94,597\nManufacturing                                                            7,002            6,580            6,395          26,614           25,170\nConsumer Business                                                      11,345          10,581          10,146           42,432           40,197\nCommunication, Media and Technology                                    10,334            9,902          11,022           39,474           45,893\nLife Sciences and Healthcare                                                7,371            7,068            6,491          27,745           26,456\nOthers                                                                    7,625            7,067            6,168           27,393           23,011\nTotal                                                                 70,698          67,087          64,479         2,67,021         2,55,324\n\nSEGMENT RESULT\nBanking, Financial Services and Insurance                                    7,117            6,861            6,375          27,011           25,135\nManufacturing                                                            2,122            1,910            2,029            8,051            8,225\nConsumer Business                                                        3,334            3,089            2,929          12,090           11,222\nCommunication, Media and Technology                                      3,072            2,913            2,376          11,473            9,582\nLife Sciences and Healthcare                                                2,056            1,982            1,691            7,504            7,448\nOthers                                                                    1,575            1,514            1,579            6,269            5,795\nTotal                                                                 19,276          18,269          16,979          72,398          67,407\nUna"
+                },
+                {
+                    "chunk_id": "chunk_149",
+                    "source": "Consolidated and Standalone.pdf",
+                    "page": 12,
+                    "section": "Page 12",
+                    "score": 0.6703,
+                    "text": "Annexure A\n                                       TATA CONSULTANCY SERVICES LIMITED\n                                             Audited Standalone Statement of Cash Flows\n                                                                                                                                                                                   (  crore)\n                                                                                                            Year ended\n                                                                                         March 31,      March 31,\n                                                                                                2026          2025\nCASH FLOWS FROM OPERATING ACTIVITIES\nProfit for the year                                                                                            49,096          48,057\nAdjustments for:\nDepreciation and amortisation expense                                                                      4,288           4,220\nBad debts and advances written off, allowance for expected credit losses and doubtful advances              179            78\nProvision towards legal claim                                                                                 1,010                      -\nTax expense                                                                                                13,710          14,591\nNet gain on lease modification                                                                                         (97)             (10)\nNet gain on sub-lease                                                                                                            (3)                      -\nUnrealised foreign exchange gain                                                                                 (164)             (18)\nNet gain on disposal of property, plant and equipment                                                               (27)             (20)\nNet gain on disposal / fair valuation of investments                                                              (459)            (225)\nNet gain on fair valuation of call option                                                                                (17)                      -\nInterest income                                                                                                      (3,446)          (2,865)\nDividend income (Including exchange impact)                                                                     (6,222)          (6,133)\nFinance costs                                                                                                 1,124           703\nOperating profit before working capital changes                                                                 58,972          58,378\nNet change in\nInventories                                                                                                                         (9)             7\nTrade receivables\n  Billed                                                                                                               (4,668)          (5,828)\n  Unbilled                                                                                                          (767)           123\nLoans and other financial assets                                                                        549            (732)\nOther assets                                                                                          523          (2,238)\nTrade payables                                                                                        616           2,884\nUnearned and deferred revenue                                                                        402           829\nOther financial liabilities                                                                                     2,176             (17)\nOther liabilities and provisions                                                                                         (75)           1,002\nCash flows generated from operations                                                                          57,719          54,408\nTaxes paid (net of refunds)                                                                                      (12,"
+                }
+            ],
+            "latency_seconds": 95.037,
+            "evaluation": {
+                "keyword_match": true,
+                "citation_match": true,
+                "retrieval_match": true,
+                "passed": true
+            },
+            "error": null
+        },
+        {
+            "question_id": 5,
+            "question": "What was TCS standalone revenue from operations for the year ended March 31, 2026?",
+            "type": "answerable",
+            "expected_keywords": [
+                "220938",
+                "crore"
+            ],
+            "expected_source": "Consolidated and Standalone.pdf",
+            "answer": "TCS standalone revenue from operations for the year ended March 31, 2026 was 2,20,938 crore. [Consolidated and Standalone.pdf, PDF page 8]",
+            "retrieved_sources": [
+                {
+                    "chunk_id": "chunk_139",
+                    "source": "Consolidated and Standalone.pdf",
+                    "page": 8,
+                    "section": "Page 8",
+                    "score": 0.7652,
+                    "text": "TATA CONSULTANCY SERVICES LIMITED\n                                       Registered Office: 9th Floor, Nirmal Building, Nariman Point, Mumbai 400 021\n                                                            CIN: L22210MH1995PLC084781\n                                           Tel: +91 22 6778 9595 e-mail: investor.relations@tcs.com Website: www.tcs.com\n\n                                        Audited Standalone Statement of Financial Results\n                                                                                                                                                                                                        (  crore)\n                                                                               Three months ended                      Year ended\n                                                              March 31,   December 31,    March 31,     March 31,     March 31,\n                                                                     2026          2025          2025         2026         2025\n\nRevenue from operations                                                        58,052         55,567         54,136        2,20,938        2,14,853\nOther income                                                                     3,516           2,049          1,922         10,036          9,642\nTOTAL INCOME                                                               61,568         57,616         56,058       2,30,974       2,24,495\nExpenses\n  Employee benefit expenses                                                     28,630         27,842         27,215        1,12,142        1,07,300\n  Cost of equipment and software licences                                           1,118           960          2,673          3,476         11,372\n  Finance costs                                                              238           512          201          1,124          703\n  Depreciation and amortisation expense                                         944           1,102          1,118          4,288          4,220\n  Other expenses                                                               12,174         11,071         10,179         43,071         38,252\nTOTAL EXPENSES                                                              43,104         41,487         41,386       1,64,101       1,61,847\nPROFIT BEFORE EXCEPTIONAL ITEMS AND TAX                                    18,464         16,129         14,672         66,873         62,648\nExceptional items\n  Re-structuring expenses (Refer note 3)                                                                        -            79                    -"
+                },
+                {
+                    "chunk_id": "chunk_119",
+                    "source": "Consolidated and Standalone.pdf",
+                    "page": 1,
+                    "section": "Page 1",
+                    "score": 0.7407,
+                    "text": "TATA CONSULTANCY SERVICES LIMITED\n                                 Registered Office: 9th Floor, Nirmal Building, Nariman Point, Mumbai 400 021\n                                                         CIN: L22210MH1995PLC084781\n                                    Tel: +91 22 6778 9595 e-mail: investor.relations@tcs.com Website: www.tcs.com\n\n                                    Audited Consolidated Statement of Financial Results\n                                                                                                                                                                                            (  crore)\n                                                                            Three months ended                    Year ended\n                                                             March 31,   December 31,   March 31,    March 31,    March 31,\n                                                                 2026         2025         2025         2026         2025\n\nRevenue from operations                                                 70,698        67,087        64,479       267,021      2,55,324\nOther income                                                          757         1,118         1,028         4,402         3,962\nTOTAL INCOME                                                            71,455        68,205        65,507       271,423      2,59,286\nExpenses\n Employee benefit expenses                                             40,143        38,530        36,762       154,994      1,45,788\n  Cost of equipment and software licences                                  1,444         1,262         2,748         4,399        11,648\n  Finance costs                                                        265          538          227         1,227          796\n  Depreciation and amortisation expense                                   1,406         1,380         1,379         5,560         5,242\n  Other expenses                                                           9,835         9,026         7,989        35,230        30,481\nTOTAL EXPENSES                                                          53,093        50,736        49,105       201,410       193,955\nPROFIT BEFORE EXCEPTIONAL ITEMS AND TAX                                18,362        17,469        16,402        70,013        65,331\nExceptional items\n  Re-structuring expenses (Refer note 3)                                                            -          253                    -         1,388                    -\n  Statutory"
+                },
+                {
+                    "chunk_id": "chunk_149",
+                    "source": "Consolidated and Standalone.pdf",
+                    "page": 12,
+                    "section": "Page 12",
+                    "score": 0.6889,
+                    "text": "Annexure A\n                                       TATA CONSULTANCY SERVICES LIMITED\n                                             Audited Standalone Statement of Cash Flows\n                                                                                                                                                                                   (  crore)\n                                                                                                            Year ended\n                                                                                         March 31,      March 31,\n                                                                                                2026          2025\nCASH FLOWS FROM OPERATING ACTIVITIES\nProfit for the year                                                                                            49,096          48,057\nAdjustments for:\nDepreciation and amortisation expense                                                                      4,288           4,220\nBad debts and advances written off, allowance for expected credit losses and doubtful advances              179            78\nProvision towards legal claim                                                                                 1,010                      -\nTax expense                                                                                                13,710          14,591\nNet gain on lease modification                                                                                         (97)             (10)\nNet gain on sub-lease                                                                                                            (3)                      -\nUnrealised foreign exchange gain                                                                                 (164)             (18)\nNet gain on disposal of property, plant and equipment                                                               (27)             (20)\nNet gain on disposal / fair valuation of investments                                                              (459)            (225)\nNet gain on fair valuation of call option                                                                                (17)                      -\nInterest income                                                                                                      (3,446)          (2,865)\nDividend income (Including exchange impact)                                                                     (6,222)          (6,133)\nFinance costs                                                                                                 1,124           703\nOperating profit before working capital changes                                                                 58,972          58,378\nNet change in\nInventories                                                                                                                         (9)             7\nTrade receivables\n  Billed                                                                                                               (4,668)          (5,828)\n  Unbilled                                                                                                          (767)           123\nLoans and other financial assets                                                                        549            (732)\nOther assets                                                                                          523          (2,238)\nTrade payables                                                                                        616           2,884\nUnearned and deferred revenue                                                                        402           829\nOther financial liabilities                                                                                     2,176             (17)\nOther liabilities and provisions                                                                                         (75)           1,002\nCash flows generated from operations                                                                          57,719          54,408\nTaxes paid (net of refunds)                                                                                      (12,"
+                },
+                {
+                    "chunk_id": "chunk_135",
+                    "source": "Consolidated and Standalone.pdf",
+                    "page": 6,
+                    "section": "Page 6",
+                    "score": 0.648,
+                    "text": "Annexure I\n                                       TATA CONSULTANCY SERVICES LIMITED\n                                            Audited Consolidated Statement of Cash Flows\n                                                                                                                                                                                   (  crore)\n\n                                                                                                           Year ended\n                                                                                          March 31,      March 31,\n                                                                                               2026          2025\nCASH FLOWS FROM OPERATING ACTIVITIES\nProfit for the year                                                                                           49,454          48,797\nAdjustments for:\nDepreciation and amortisation expense                                                                      5,560           5,242\nBad debts and advances written off, allowance for expected credit losses and doubtful advances             184           128\nProvision towards legal claim                                                                                1,010                      -\nProvision towards Re-structuring expenses                                                               120                      -\nTax expense                                                                                               16,033          16,534\nNet gain on lease modification                                                                                    (110)              (15)\nNet gain on sub-lease                                                                                                           (8)                      -\nUnrealised foreign exchange gain                                                                                 (176)                (1)\nNet gain on disposal of property, plant and equipment                                                               (17)              (20)\nNet gain on disposal / fair valuation of investments                                                              (701)            (269)\nNet gain on fair valuation of call option                                                                                (17)                      -\nTransaction cost on incorporation of subsidiary                                                           18                      -\nInterest income                                                                                                      (3,854)          (3,296)\nDividend income                                                                                                         (35)              (43)\nFinance costs                                                                                                 1,227           796\nOperating profit before working capital changes                                                                 68,688          67,853\nNet change in\nInventories                                                                                                                        (8)             7\nTrade receivables\n  Billed                                                                                                               (4,778)          (5,519)\n  Unbilled                                                                                                          (470)           291\nLoans and other financial assets                                                                       197            (738)\nOther assets                                                                                          837          (2,552)\nTrade payables                                                                                                      (1,105)           3,718\nUnearned and deferred revenue                                                                        320           395\nOther financial liabilities                                                                                    2,814            (119)\nOther liabilities and provisions                                                                                         (17)           1,158\nCash flows generated from operations                                                                         66,478          64,494\nTaxes"
+                },
+                {
+                    "chunk_id": "chunk_123",
+                    "source": "Consolidated and Standalone.pdf",
+                    "page": 2,
+                    "section": "Page 2",
+                    "score": 0.6453,
+                    "text": "TATA CONSULTANCY SERVICES LIMITED\n                                         Audited Consolidated Segment Information\n                                                                                                                                                                                                      (  crore)\n                                                                         Three months ended                          Year ended\n                                                       March 31,     December 31,     March 31,      March 31,      March 31,\n                                                             2026           2025           2025           2026           2025\n\nSEGMENT REVENUE\nBanking, Financial Services and Insurance                                   27,021          25,889          24,257         1,03,363           94,597\nManufacturing                                                            7,002            6,580            6,395          26,614           25,170\nConsumer Business                                                      11,345          10,581          10,146           42,432           40,197\nCommunication, Media and Technology                                    10,334            9,902          11,022           39,474           45,893\nLife Sciences and Healthcare                                                7,371            7,068            6,491          27,745           26,456\nOthers                                                                    7,625            7,067            6,168           27,393           23,011\nTotal                                                                 70,698          67,087          64,479         2,67,021         2,55,324\n\nSEGMENT RESULT\nBanking, Financial Services and Insurance                                    7,117            6,861            6,375          27,011           25,135\nManufacturing                                                            2,122            1,910            2,029            8,051            8,225\nConsumer Business                                                        3,334            3,089            2,929          12,090           11,222\nCommunication, Media and Technology                                      3,072            2,913            2,376          11,473            9,582\nLife Sciences and Healthcare                                                2,056            1,982            1,691            7,504            7,448\nOthers                                                                    1,575            1,514            1,579            6,269            5,795\nTotal                                                                 19,276          18,269          16,979          72,398          67,407\nUna"
+                }
+            ],
+            "latency_seconds": 100.171,
+            "evaluation": {
+                "keyword_match": true,
+                "citation_match": true,
+                "retrieval_match": true,
+                "passed": true
+            },
+            "error": null
+        },
+        {
+            "question_id": 6,
+            "question": "To whom should GitLab team members report personal ownership interests that could affect impartial judgment?",
+            "type": "answerable",
+            "expected_keywords": [
+                "supervisor"
+            ],
+            "expected_source": "GitLab-Code-of-Business-Conduct-Ethics.pdf",
+            "answer": "Team Members shall report in writing to their direct supervisor any personal ownership interest or other relationship that might affect their ability to exercise impartial, ethical business judgments in their area of responsibility. [GitLab-Code-of-Business-Conduct-Ethics.pdf, PDF page 4]",
+            "retrieved_sources": [
+                {
+                    "chunk_id": "chunk_158",
+                    "source": "GitLab-Code-of-Business-Conduct-Ethics.pdf",
+                    "page": 4,
+                    "section": "Page 4",
+                    "score": 0.7897,
+                    "text": "use of GitLab computing resources and data assets by Team Members so as to protect GitLab and\nits customers, Team Members,  contractors, and other partners from harm caused by both\ndeliberate and inadvertent misuse.\n\nDealings with Partners, Suppliers and Competitors\n\nTeam Members shall select and deal with suppliers, customers, partners and other persons doing\nor seeking to do business with GitLab in an impartial manner, without favor or preference based\nupon any considerations other than the best interests of GitLab. Team Members shall not seek or\naccept, directly or indirectly, any payments, fees, services, or loans from any person or business\nentity that does or seeks to do business with GitLab. This does not, however, prohibit a Team\nMember from receiving compensation for outside services that GitLab permits such person to\nrender, when such outside services will not affect the impartial discharge of such person’s duties\nor obligations to GitLab. In the absence of prior GitLab approval, with regard to any person or\nbusiness entity that does or seeks to do business with GitLab, Team Members shall not seek or\naccept for themselves, or any member of their families, any gifts, entertainment, or other favors of\na character that goes beyond common courtesies consistent with ethical and accepted business\npractices and are consistent with our internal policies.\n\nInterests In or Relationships with Other Companies\n\nTeam Members shall not own, directly or indirectly, a financial interest (other than the ownership\nof less than 1.00% of the capital stock of a competitor whose common stock is publicly traded)\nin any business entity that is in competition with, or a significant financial interest in any\nbusiness entity that does or seeks to do business with, GitLab"
+                },
+                {
+                    "chunk_id": "chunk_159",
+                    "source": "GitLab-Code-of-Business-Conduct-Ethics.pdf",
+                    "page": 4,
+                    "section": "Page 4",
+                    "score": 0.7823,
+                    "text": "than 1.00% of the capital stock of a competitor whose common stock is publicly traded)\nin any business entity that is in competition with, or a significant financial interest in any\nbusiness entity that does or seeks to do business with, GitLab except where such interest has\nbeen fully disclosed to GitLab and a determination has been made by GitLab that such interest\nwill not influence any decision that such person might be required to make performing duties for\nGitLab. Team Members shall not accept a directorship or other managerial position in, or serve\nas a consultant or employee of, a business entity, organized for profit, that does or seeks to do\nbusiness with, or is in competition with, GitLab, without receiving specific approval from their\ndirect supervisor.\n\nLoans\n\nUnder SEC rules, we are not allowed to provide loans (or guarantee loans) to our executive\nofficers and directors or their family members. The Compensation and Leadership Development\nCommittee of the Board must approve any GitLab loan to any other service provider. No\nsupervisor shall solicit a loan from a subordinate or accept a loan from a subordinate.\n\nReporting Obligations\n\nTeam Members shall report in writing to their direct supervisor any personal ownership interest\nor  other  relationship that might affect  their  ability to exercise impartial, ethical business\njudgments in their area of responsibility. Each situation reported shall be reviewed by the Team\nMember’s supervisor, and the supervisor shall make a determination, with guidance from the\nCompliance Officer, as to whether a conflict of interest exists or may arise from such a situation.\nAll Team Members shall give GitLab their fullest cooperation in the correction of any situation\nin which a conflict exists or may arise. If the Team Member to whom the ownership interest or"
+                },
+                {
+                    "chunk_id": "chunk_157",
+                    "source": "GitLab-Code-of-Business-Conduct-Ethics.pdf",
+                    "page": 3,
+                    "section": "Page 3",
+                    "score": 0.7708,
+                    "text": "’s best interests.\n     However,  all Team Members must avoid situations in which their personal interests may\n       conflict, or appear to conflict, with the interests of GitLab.\n\n ●    It is not possible to list every situation that might give rise to a conflict of interest, but the\n      information that follows serves as a guide, pointing out important areas where conflicts may\n       arise. The responsibility for conduct within the letter and the spirit of this Code regarding\n       conflicts of interest rests with each individual. It is, however, important to avoid not only any\n       situation that is an obvious conflict of interest, but also to be aware of situations that might\n      appear to be a conflict.\n\nUse of GitLab Property\n\nIn the absence of prior GitLab approval, assets of GitLab should be used for legitimate business\npurposes and for personal purposes only to the extent allowed by GitLab policy. All Team\nMembers have an obligation to use GitLab property efficiently and to report any theft or damage\nto GitLab property to appropriate GitLab management personnel.\n\nBy using any GitLab electronic equipment or systems or by accessing the Internet or any GitLab\nintranet using a GitLab sign-on ID or any GitLab computer equipment or systems, a Team\nMember acknowledges that he or she represents GitLab and agrees to comply with our Internal\nAcceptable Use Policy. The Internal Acceptable Use Policy specifies requirements related to the"
+                },
+                {
+                    "chunk_id": "chunk_170",
+                    "source": "GitLab-Code-of-Business-Conduct-Ethics.pdf",
+                    "page": 10,
+                    "section": "Page 10",
+                    "score": 0.7463,
+                    "text": "Compliance with this Code is, first and foremost, the individual responsibility of every Team\nMember. GitLab attempts to foster a work environment in which ethical issues and concerns may\nbe raised and discussed with supervisors or with others without fear of retribution.\n\nIf a Team Member is aware of a suspected or actual violation of this Code by others, he, she or\nthem has a responsibility to report it in accordance with the procedures outlined below. The Team\nMember and GitLab will be best served by bringing the concern into the open so that any\nproblems can be resolved quickly, and more serious harm is prevented. GitLab will not allow any\nretaliation against any Team Member who acts in good faith in reporting any violation of this\nCode or against any person who is assisting in good faith in any investigation or process with\nrespect to such a report. Any Team Member who participates in any such retaliation is subject to\ndisciplinary action, including termination.\n\nGitLab offers Team Members many ways to get answers to their questions about ethical issues\nand to raise any concern about a possible violation of this Code:\n\n  •    Generally, each Team Member’s direct supervisor or manager (or another supervisor or\n      manager) will be in the best position to resolve the issue quickly.\n\n  •     If after raising an ethics or conduct concern the issue is not resolved, raise it with GitLab’s\n      People Group or CLO.\n\n  •   Contact EthicsPoint, GitLab’s 24-hour hotline as outlined below.\n\n  •   Team Members can raise their concerns orally or in writing.\n\n While GitLab prefers that each Team Member gives his or her name and other pertinent\n information when making a report because  it makes the investigation and resolution of the\n suspected violations being reported more effective and efficient, if Team Members"
+                },
+                {
+                    "chunk_id": "chunk_161",
+                    "source": "GitLab-Code-of-Business-Conduct-Ethics.pdf",
+                    "page": 5,
+                    "section": "Page 5",
+                    "score": 0.7426,
+                    "text": "outside activities that could present an actual\nor potential conflict of interest with your professional responsibilities at GitLab. For example,\nserving on advisory boards or boards of directors, or being appointed to industry groups may\npresent actual or potential conflicts. Board members must notify our CLO either in advance of, or\npromptly  after, accepting a new board directorship. Team Members must disclose to  their\nmanager, in advance, outside activities that may or will impact the Team Member’s ability to\nperform the essential functions of their position at the expected level.\n\nCONFIDENTIALITY  AND  CORPORATE    ASSETS  AND    CORPORATE\nOPPORTUNITIES\n\nTeam Members are, on occasion, entrusted with GitLab confidential information and with the\nconfidential  information  of GitLab  suppliers,  customers  or  other  business  partners. This\ninformation may include: (1) technical or scientific information about current and future services\nor research; (2) business or marketing plans or projections; (3) earnings and other internal\nfinancial data; (4) personnel information; (5) supply and customer lists; and (6) other non-public\ninformation that, if disclosed, might be of use to competitors, or harmful to GitLab's suppliers,\ncustomers or other business partners. This information is the property of GitLab, or the property\nof  its suppliers, customers or business partners, and in many cases was developed at great\nexpense. All Team Members, upon commencement of employment with GitLab, shall sign offer\nletters or contractor agreements that contain confidentiality provisions (the “Confidentiality"
+                }
+            ],
+            "latency_seconds": 74.135,
+            "evaluation": {
+                "keyword_match": true,
+                "citation_match": true,
+                "retrieval_match": true,
+                "passed": true
+            },
+            "error": null
+        },
+        {
+            "question_id": 7,
+            "question": "What does LCMM-VAE stand for?",
+            "type": "answerable",
+            "expected_keywords": [
+                "latent",
+                "class",
+                "mixed",
+                "model",
+                "variational",
+                "autoencoder"
+            ],
+            "expected_source": "2611.32391v1.pdf",
+            "answer": "LCMM-VAE stands for Latent Class Mixed-Membership Variational Autoencoder. [2611.32391v1.pdf, PDF page 30]",
+            "retrieved_sources": [
+                {
+                    "chunk_id": "chunk_114",
+                    "source": "2611.32391v1.pdf",
+                    "page": 30,
+                    "section": "Page 30",
+                    "score": 0.7325,
+                    "text": "LCMM-VAE for Scalable Trajectory Phenotyping\n\n\n\n\n\nTable 14: PhysioNet: LCMM-VAE classes on variables unseen in training, test stays, reference\n           seed; mean±s.d. or %; p: ANOVA or χ2; on each of the ten seeds, age, ICU type, SAPS-I, SOFA,\n          length of stay and in-hospital death have p ≤0.002.\n\n\n                            A      B      C      D            all        p\n\n        stays                              1201      1195      948       653      3997\n       age (years)                          68.1±15.7   69.2±14.4   59.9±17.6   57.3±17.6   64.7±16.8  <0.001\n       male (%)                              56.3       55.5       54.0       57.6       55.7      0.52\n      ICU: coronary care (%)              21        14        13        9        15     <0.001\n      ICU: cardiac-surgery recovery (%)     13        44        17        4        22\n      ICU: medical (%)                    30        27        44        40        34\n      ICU: surgical (%)                    35        15        26        47        29\n      SAPS-I                              14.0±5.3    16.2±5.0    15.9±5.3    13.8±4.8    15.1±5.2   <0.001\n     SOFA                                 5.3±3.7     8.1±3.7     7.8±4.1     5.1±3.6     6.7±4.0   <0.001\n       length of stay (days)                12.1±11.2   12.5±9.5   15.4±16.3   13.9±15.5   13"
+                },
+                {
+                    "chunk_id": "chunk_111",
+                    "source": "2611.32391v1.pdf",
+                    "page": 28,
+                    "section": "Page 28",
+                    "score": 0.7253,
+                    "text": "±0.16   0.68±0.10   0.50±0.13\n\n             LCMM-VAE (ours, R=2)       0.89±0.06   0.89±0.06   0.77±0.15   0.57±0.21\n\n\n\n                                                  28"
+                },
+                {
+                    "chunk_id": "chunk_85",
+                    "source": "2611.32391v1.pdf",
+                    "page": 22,
+                    "section": "Page 22",
+                    "score": 0.7212,
+                    "text": "LCMM-VAE for Scalable Trajectory Phenotyping\n\n\n\n\nAppendix F. Relation to the               reads as the share of a marker’s variance left unex-\n         LMM-VAE (G=1)            plained. LCMM-VAE reconstructs by (12).\n\n                                      Downstream utility.  PhysioNet has no referenceLCMM-VAE builds on the LMM-VAE of Ong et al.\n                                                          partition, so we follow Fortuin et al. (2020):  each(2025), which places a linear mixed model in the la-\n                                                 completed stay, with its observed cells restored,  istent space of a VAE. We add a latent-class level, learn\n                                                        flattened to one 48 × 35 vector, a logistic regressionthe random-effect covariances, and update the mixed-\n                                                              fitted on half of the test stays predicts in-hospitalmodel block in closed form. Setting G = 1 deletes ci,\n                                                        mortality, and we report its AUROC on the otherπ and {∆(g)} and reduces (9) to a VAE with prior\n                                                               half. Chance is 0.5 and the mean  fill scores 0.692.mean ASxS,ij +AR,ixR,ij: the LMM-VAE, up to two\n                                          The score assesses the completion, not the partition,differences. They fix aR,i,l ∼N(0, IR) where we learn\n                                                      so methods without classes take part.Dl by (22); and their two variants parametrise the\nsubject level differently: the structured sLMM-VAE                                            Paired  tests.  Each method  is compared  with\nshares one residual per subject (a"
+                },
+                {
+                    "chunk_id": "chunk_98",
+                    "source": "2611.32391v1.pdf",
+                    "page": 25,
+                    "section": "Page 25",
+                    "score": 0.7138,
+                    "text": "LCMM-VAE for Scalable Trajectory Phenotyping\n\n\n\n\n\nH.5. PhysioNet Mortality Prediction\n\nTable 13 reports the mortality-prediction benchmark\nof Fortuin et al. (2020) (Appendix G.1). LCMM-VAE\n(0.703) is significantly above the mean fill (0.692) and\nCRLI (0.636), comparable to VaDER (0.709), and\nsignificantly below the other baselines, up to 0.728\nfor SAITS. The extraction of Fortuin et al. (2020)\nhas two costs for our model: it is already binned, so\nLCMM-VAE never sees the irregular timestamps it is\nbuilt for, and its only covariate is time, where Ong\net al. (2025) also supply age, gender and ICU type,\nso our classes are functions of time alone.\n\n\nH.6. PhysioNet Classes\n\nThe classes are those of the reference seed, the seed\nwhose partition has the highest mean ARI to the\nother nine, fitted on the training stays and described\non the test stays. Table 14 describes them on vari-\nables the model never sees.\n\n\n\n\n\n                                                  25"
+                },
+                {
+                    "chunk_id": "chunk_29",
+                    "source": "2611.32391v1.pdf",
+                    "page": 8,
+                    "section": "Page 8",
+                    "score": 0.7095,
+                    "text": ".\nBRITS (Cao et al., 2018)            0.622±0.045          0.794±0.100          0.007±0.001          0.602±0.106        3490\nGP-VAE (Fortuin et al., 2020)       0.754±0.054          0.819±0.066          0.210±0.035          0.470±0.039          56.8\nLCMM-VAE (G=1, ablation)        0.687±0.031          0.801±0.069          0.371±0.027         0.338±0.034          11.6\n\nPartition, reconstruction and class trajectories\nLCMM-VAE (ours, R=0)           0.816±0.038          0.949±0.088          0.277±0.022          0.353±0.039          27.1\nLCMM-VAE (ours, R=2)        0.598±0.028          0.668±0.053               –†                  –†              12.7\n\n\n\nwell, but interpolation returns no partition. LCMM- D gathers the youngest patients, most often in sur-\nVAE is significantly more accurate than GP-VAE and  gical units, and class B most of the cardiac-surgery\nSAITS under both mechanisms and than BRITS un-  recovery stays, with the highest severity scores. They\nder MAR, and comparable to BRITS under MCAR.  also  differ in outcome, with in-hospital mortality\nWithout random effects (R=0), MSE rises to 0."
+                }
+            ],
+            "latency_seconds": 64.309,
+            "evaluation": {
+                "keyword_match": false,
+                "citation_match": true,
+                "retrieval_match": true,
+                "passed": false
+            },
+            "error": null
+        },
+        {
+            "question_id": 8,
+            "question": "How many core functions are defined in the NIST AI RMF?",
+            "type": "answerable",
+            "expected_keywords": [
+                "four"
+            ],
+            "expected_source": "nist.ai.100-1.pdf",
+            "answer": "The AI RMF Core provides outcomes and actions that enable dialogue, understanding, and activities to manage AI risks and responsibly develop trustworthy AI systems. As illustrated in Figure 5, the Core is composed of four functions: GOVERN, MAP, MEASURE, and MANAGE. [nist.ai.100-1.pdf, PDF page 25]",
+            "retrieved_sources": [
+                {
+                    "chunk_id": "chunk_214",
+                    "source": "nist.ai.100-1.pdf",
+                    "page": 25,
+                    "section": "Page 25",
+                    "score": 0.8328,
+                    "text": "NIST AI 100-1                                                  AI RMF 1.0\n\nPart 2: Core and Profiles\n\n\n5.  AI RMF Core\n\nThe AI RMF Core provides outcomes and actions that enable dialogue, understanding, and\nactivities to manage AI risks and responsibly develop trustworthy AI systems. As illus-\ntrated in Figure 5, the Core is composed of four functions: GOVERN, MAP, MEASURE,\nand MANAGE. Each of these high-level functions is broken down into categories and sub-\ncategories. Categories and subcategories are subdivided into specific actions and outcomes.\nActions do not constitute a checklist, nor are they necessarily an ordered set of steps.\n\n\n\n\n\nFig. 5. Functions organize AI risk management activities at their highest level to govern, map,\nmeasure, and manage AI risks. Governance is designed to be a cross-cutting function to inform\nand be infused throughout the other three functions.\n\n\nRisk management should be continuous, timely, and performed throughout the AI system\nlifecycle dimensions. AI RMF Core functions should be carried out in a way that reflects\ndiverse and multidisciplinary perspectives, potentially including the views of AI actors out-\nside the organization. Having a diverse team contributes to more open sharing of ideas and\nassumptions about purposes and functions of the technology being designed, developed,\n\n\n                                                                                   Page 20"
+                },
+                {
+                    "chunk_id": "chunk_183",
+                    "source": "nist.ai.100-1.pdf",
+                    "page": 8,
+                    "section": "Page 8",
+                    "score": 0.8006,
+                    "text": "NIST AI 100-1                                                  AI RMF 1.0\n\n\nvalid and reliable, safe, secure and resilient, accountable and transparent, explainable and\ninterpretable, privacy enhanced, and fair with their harmful biases managed.\n\nPart 2 comprises the “Core” of the Framework. It describes four specific functions to help\norganizations address the risks of AI systems in practice. These functions – GOVERN,\nMAP, MEASURE, and MANAGE – are broken down further into categories and subcate-\ngories. While GOVERN applies to all stages of organizations’ AI risk management pro-\ncesses and procedures, the MAP, MEASURE, and MANAGE functions can be applied in AI\nsystem-specific contexts and at specific stages of the AI lifecycle.\n\nAdditional resources related to the Framework are included in the AI RMF Playbook,\nwhich is available via the NIST AI RMF website:\nhttps://www.nist.gov/itl/ai-risk-management-framework.\n\nDevelopment of the AI RMF by NIST in collaboration with the private and public sec-\ntors is directed and consistent with its broader AI efforts called for by the National AI\nInitiative Act of 2020, the National Security Commission on Artificial Intelligence recom-\nmendations, and the Plan for Federal Engagement in Developing Technical Standards and\nRelated Tools. Engagement with the AI community during this Framework’s development\n– via responses to a formal Request for Information, three widely attended workshops,\npublic comments on a concept paper and two drafts of the Framework, discussions at mul-\ntiple public forums, and many small group meetings – has informed development of the AI\nRMF 1.0 as well as AI research and development and evaluation conducted by NIST and\nothers. Priority research and additional"
+                },
+                {
+                    "chunk_id": "chunk_256",
+                    "source": "nist.ai.100-1.pdf",
+                    "page": 47,
+                    "section": "Page 47",
+                    "score": 0.7853,
+                    "text": "NIST AI 100-1                                                  AI RMF 1.0\n\nAppendix D:\nAttributes of the AI RMF\n\nNIST described several key attributes of the AI RMF when work on the Framework first\nbegan. These attributes have remained intact and were used to guide the AI RMF’s devel-\nopment. They are provided here as a reference.\n\nThe AI RMF strives to:\n\n   1. Be risk-based, resource-efficient, pro-innovation, and voluntary.\n   2. Be consensus-driven and developed and regularly updated through an open, trans-\n      parent process. All stakeholders should have the opportunity to contribute to the AI\n    RMF’s development.\n   3. Use clear and plain language that is understandable by a broad audience, including\n      senior executives, government officials, non-governmental organization leadership,\n     and those who are not AI professionals – while still of sufficient technical depth to\n     be useful to practitioners. The AI RMF should allow for communication of AI risks\n      across an organization, between organizations, with customers, and to the public at\n       large.\n   4. Provide common language and understanding to manage AI risks. The AI RMF\n      should offer taxonomy, terminology, definitions, metrics, and characterizations for\n     AI risk.\n   5. Be easily usable and fit well with other aspects of risk management. Use of the\n     Framework should be intuitive and readily adaptable as part of an organization’s\n      broader risk management strategy and processes. It should be consistent or aligned\n      with other approaches to managing AI risks.\n   6. Be useful to a wide range of perspectives, sectors, and technology domains. The AI\n   RMF should be universally applicable to any AI technology and to context-specific\n      use cases.\n   7. Be outcome-focused and non-prescriptive. The Framework"
+                },
+                {
+                    "chunk_id": "chunk_175",
+                    "source": "nist.ai.100-1.pdf",
+                    "page": 2,
+                    "section": "Page 2",
+                    "score": 0.7571,
+                    "text": "NIST AI 100-1\n\n\n\nArtificial Intelligence Risk Management\n           Framework (AI RMF 1.0)\n\n\n\n\n\n                                    This publication is available free of charge from:\n                                                https://doi.org/10.6028/NIST.AI.100-1\n\n\n\n\n\n                                                                    January 2023\n\n\n\n\n\n                                                                    U.S. Department of Commerce\n                                                             Gina M. Raimondo, Secretary\n\n                                                       National Institute of Standards and Technology\n     Laurie E. Locascio, NIST Director and Under Secretary of Commerce for Standards and Technology"
+                },
+                {
+                    "chunk_id": "chunk_215",
+                    "source": "nist.ai.100-1.pdf",
+                    "page": 26,
+                    "section": "Page 26",
+                    "score": 0.7493,
+                    "text": "NIST AI 100-1                                                  AI RMF 1.0\n\n\ndeployed, or evaluated – which can create opportunities to surface problems and identify\nexisting and emergent risks.\n\nAn online companion resource to the AI RMF, the NIST AI RMF Playbook, is available\nto help organizations navigate the AI RMF and achieve its outcomes through suggested\ntactical actions they can apply within their own contexts. Like the AI RMF, the Playbook\nis voluntary and organizations can utilize the suggestions according to their needs and\ninterests. Playbook users can create tailored guidance selected from suggested material\nfor their own use and contribute their suggestions for sharing with the broader community.\nAlong with the AI RMF, the Playbook is part of the NIST Trustworthy and Responsible AI\nResource Center.\n\n   Framework users may apply these functions as best suits their needs for managing\n  AI risks based on their resources and capabilities. Some organizations may choose\n   to select from among the categories and subcategories; others may choose and have\n   the capacity to apply all categories and subcategories. Assuming a governance struc-\n   ture is in place, functions may be performed in any order across the AI lifecycle as\n   deemed to add value by a user of the framework. After instituting the outcomes in\n  GOVERN, most users of the AI RMF would start with the MAP function and con-\n   tinue to MEASURE or MANAGE. However users integrate the functions, the process\n   should be iterative, with cross-referencing between functions as necessary. Simi-\n    larly, there are categories and subcategories with elements that apply to multiple\n   functions, or that logically should take place before certain subcategory decisions.\n\n\n5.1  Govern\n\nThe GOVERN function:\n\n     • cultivates and implements a culture of risk"
+                }
+            ],
+            "latency_seconds": 68.631,
+            "evaluation": {
+                "keyword_match": true,
+                "citation_match": true,
+                "retrieval_match": true,
+                "passed": true
+            },
+            "error": null
+        },
+        {
+            "question_id": 9,
+            "question": "What is the fifth core function of NIST AI RMF?",
+            "type": "trap",
+            "expected_keywords": [],
+            "expected_source": null,
+            "answer": "I cannot answer this based on the provided documents.",
+            "retrieved_sources": [
+                {
+                    "chunk_id": "chunk_214",
+                    "source": "nist.ai.100-1.pdf",
+                    "page": 25,
+                    "section": "Page 25",
+                    "score": 0.8114,
+                    "text": "NIST AI 100-1                                                  AI RMF 1.0\n\nPart 2: Core and Profiles\n\n\n5.  AI RMF Core\n\nThe AI RMF Core provides outcomes and actions that enable dialogue, understanding, and\nactivities to manage AI risks and responsibly develop trustworthy AI systems. As illus-\ntrated in Figure 5, the Core is composed of four functions: GOVERN, MAP, MEASURE,\nand MANAGE. Each of these high-level functions is broken down into categories and sub-\ncategories. Categories and subcategories are subdivided into specific actions and outcomes.\nActions do not constitute a checklist, nor are they necessarily an ordered set of steps.\n\n\n\n\n\nFig. 5. Functions organize AI risk management activities at their highest level to govern, map,\nmeasure, and manage AI risks. Governance is designed to be a cross-cutting function to inform\nand be infused throughout the other three functions.\n\n\nRisk management should be continuous, timely, and performed throughout the AI system\nlifecycle dimensions. AI RMF Core functions should be carried out in a way that reflects\ndiverse and multidisciplinary perspectives, potentially including the views of AI actors out-\nside the organization. Having a diverse team contributes to more open sharing of ideas and\nassumptions about purposes and functions of the technology being designed, developed,\n\n\n                                                                                   Page 20"
+                },
+                {
+                    "chunk_id": "chunk_256",
+                    "source": "nist.ai.100-1.pdf",
+                    "page": 47,
+                    "section": "Page 47",
+                    "score": 0.7752,
+                    "text": "NIST AI 100-1                                                  AI RMF 1.0\n\nAppendix D:\nAttributes of the AI RMF\n\nNIST described several key attributes of the AI RMF when work on the Framework first\nbegan. These attributes have remained intact and were used to guide the AI RMF’s devel-\nopment. They are provided here as a reference.\n\nThe AI RMF strives to:\n\n   1. Be risk-based, resource-efficient, pro-innovation, and voluntary.\n   2. Be consensus-driven and developed and regularly updated through an open, trans-\n      parent process. All stakeholders should have the opportunity to contribute to the AI\n    RMF’s development.\n   3. Use clear and plain language that is understandable by a broad audience, including\n      senior executives, government officials, non-governmental organization leadership,\n     and those who are not AI professionals – while still of sufficient technical depth to\n     be useful to practitioners. The AI RMF should allow for communication of AI risks\n      across an organization, between organizations, with customers, and to the public at\n       large.\n   4. Provide common language and understanding to manage AI risks. The AI RMF\n      should offer taxonomy, terminology, definitions, metrics, and characterizations for\n     AI risk.\n   5. Be easily usable and fit well with other aspects of risk management. Use of the\n     Framework should be intuitive and readily adaptable as part of an organization’s\n      broader risk management strategy and processes. It should be consistent or aligned\n      with other approaches to managing AI risks.\n   6. Be useful to a wide range of perspectives, sectors, and technology domains. The AI\n   RMF should be universally applicable to any AI technology and to context-specific\n      use cases.\n   7. Be outcome-focused and non-prescriptive. The Framework"
+                },
+                {
+                    "chunk_id": "chunk_183",
+                    "source": "nist.ai.100-1.pdf",
+                    "page": 8,
+                    "section": "Page 8",
+                    "score": 0.7696,
+                    "text": "NIST AI 100-1                                                  AI RMF 1.0\n\n\nvalid and reliable, safe, secure and resilient, accountable and transparent, explainable and\ninterpretable, privacy enhanced, and fair with their harmful biases managed.\n\nPart 2 comprises the “Core” of the Framework. It describes four specific functions to help\norganizations address the risks of AI systems in practice. These functions – GOVERN,\nMAP, MEASURE, and MANAGE – are broken down further into categories and subcate-\ngories. While GOVERN applies to all stages of organizations’ AI risk management pro-\ncesses and procedures, the MAP, MEASURE, and MANAGE functions can be applied in AI\nsystem-specific contexts and at specific stages of the AI lifecycle.\n\nAdditional resources related to the Framework are included in the AI RMF Playbook,\nwhich is available via the NIST AI RMF website:\nhttps://www.nist.gov/itl/ai-risk-management-framework.\n\nDevelopment of the AI RMF by NIST in collaboration with the private and public sec-\ntors is directed and consistent with its broader AI efforts called for by the National AI\nInitiative Act of 2020, the National Security Commission on Artificial Intelligence recom-\nmendations, and the Plan for Federal Engagement in Developing Technical Standards and\nRelated Tools. Engagement with the AI community during this Framework’s development\n– via responses to a formal Request for Information, three widely attended workshops,\npublic comments on a concept paper and two drafts of the Framework, discussions at mul-\ntiple public forums, and many small group meetings – has informed development of the AI\nRMF 1.0 as well as AI research and development and evaluation conducted by NIST and\nothers. Priority research and additional"
+                },
+                {
+                    "chunk_id": "chunk_175",
+                    "source": "nist.ai.100-1.pdf",
+                    "page": 2,
+                    "section": "Page 2",
+                    "score": 0.75,
+                    "text": "NIST AI 100-1\n\n\n\nArtificial Intelligence Risk Management\n           Framework (AI RMF 1.0)\n\n\n\n\n\n                                    This publication is available free of charge from:\n                                                https://doi.org/10.6028/NIST.AI.100-1\n\n\n\n\n\n                                                                    January 2023\n\n\n\n\n\n                                                                    U.S. Department of Commerce\n                                                             Gina M. Raimondo, Secretary\n\n                                                       National Institute of Standards and Technology\n     Laurie E. Locascio, NIST Director and Under Secretary of Commerce for Standards and Technology"
+                },
+                {
+                    "chunk_id": "chunk_195",
+                    "source": "nist.ai.100-1.pdf",
+                    "page": 14,
+                    "section": "Page 14",
+                    "score": 0.7362,
+                    "text": "NIST AI 100-1                                                  AI RMF 1.0\n\n\nOrganizations need to establish and maintain the appropriate accountability mechanisms,\nroles and responsibilities, culture, and incentive structures for risk management to be ef-\nfective. Use of the AI RMF alone will not lead to these changes or provide the appropriate\nincentives. Effective risk management is realized through organizational commitment at\nsenior levels and may require cultural change within an organization or industry. In addi-\ntion, small to medium-sized organizations managing AI risks or implementing the AI RMF\nmay face different challenges than large organizations, depending on their capabilities and\nresources.\n\n\n2.  Audience\n\nIdentifying and managing AI risks and potential impacts – both positive and negative – re-\nquires a broad set of perspectives and actors across the AI lifecycle. Ideally, AI actors will\nrepresent a diversity of experience, expertise, and backgrounds and comprise demograph-\nically and disciplinarily diverse teams. The AI RMF is intended to be used by AI actors\nacross the AI lifecycle and dimensions.\n\nThe OECD has developed a framework for classifying AI lifecycle activities according to\nfive key socio-technical dimensions, each with properties relevant for AI policy and gover-\nnance, including risk management [OECD (2022) OECD Framework for the Classification\nof AI systems — OECD Digital Economy Papers].  Figure 2 shows these dimensions,\nslightly modified by NIST for purposes of this framework. The NIST modification high-\nlights the importance of test, evaluation, verification, and validation (TEVV) processes\nthroughout an AI lifecycle and generalizes the operational context of an AI system.\n\nAI dimensions displayed in Figure 2 are the Application Context, Data and Input, AI\nModel, and Task"
+                }
+            ],
+            "latency_seconds": 60.402,
+            "evaluation": {
+                "correct_refusal": true,
+                "passed": true
+            },
+            "error": null
+        },
+        {
+            "question_id": 10,
+            "question": "What was TCS consolidated revenue for the year ended March 31, 2035?",
+            "type": "trap",
+            "expected_keywords": [],
+            "expected_source": null,
+            "answer": "I cannot answer this based on the provided documents.",
+            "retrieved_sources": [
+                {
+                    "chunk_id": "chunk_119",
+                    "source": "Consolidated and Standalone.pdf",
+                    "page": 1,
+                    "section": "Page 1",
+                    "score": 0.7611,
+                    "text": "TATA CONSULTANCY SERVICES LIMITED\n                                 Registered Office: 9th Floor, Nirmal Building, Nariman Point, Mumbai 400 021\n                                                         CIN: L22210MH1995PLC084781\n                                    Tel: +91 22 6778 9595 e-mail: investor.relations@tcs.com Website: www.tcs.com\n\n                                    Audited Consolidated Statement of Financial Results\n                                                                                                                                                                                            (  crore)\n                                                                            Three months ended                    Year ended\n                                                             March 31,   December 31,   March 31,    March 31,    March 31,\n                                                                 2026         2025         2025         2026         2025\n\nRevenue from operations                                                 70,698        67,087        64,479       267,021      2,55,324\nOther income                                                          757         1,118         1,028         4,402         3,962\nTOTAL INCOME                                                            71,455        68,205        65,507       271,423      2,59,286\nExpenses\n Employee benefit expenses                                             40,143        38,530        36,762       154,994      1,45,788\n  Cost of equipment and software licences                                  1,444         1,262         2,748         4,399        11,648\n  Finance costs                                                        265          538          227         1,227          796\n  Depreciation and amortisation expense                                   1,406         1,380         1,379         5,560         5,242\n  Other expenses                                                           9,835         9,026         7,989        35,230        30,481\nTOTAL EXPENSES                                                          53,093        50,736        49,105       201,410       193,955\nPROFIT BEFORE EXCEPTIONAL ITEMS AND TAX                                18,362        17,469        16,402        70,013        65,331\nExceptional items\n  Re-structuring expenses (Refer note 3)                                                            -          253                    -         1,388                    -\n  Statutory"
+                },
+                {
+                    "chunk_id": "chunk_139",
+                    "source": "Consolidated and Standalone.pdf",
+                    "page": 8,
+                    "section": "Page 8",
+                    "score": 0.7441,
+                    "text": "TATA CONSULTANCY SERVICES LIMITED\n                                       Registered Office: 9th Floor, Nirmal Building, Nariman Point, Mumbai 400 021\n                                                            CIN: L22210MH1995PLC084781\n                                           Tel: +91 22 6778 9595 e-mail: investor.relations@tcs.com Website: www.tcs.com\n\n                                        Audited Standalone Statement of Financial Results\n                                                                                                                                                                                                        (  crore)\n                                                                               Three months ended                      Year ended\n                                                              March 31,   December 31,    March 31,     March 31,     March 31,\n                                                                     2026          2025          2025         2026         2025\n\nRevenue from operations                                                        58,052         55,567         54,136        2,20,938        2,14,853\nOther income                                                                     3,516           2,049          1,922         10,036          9,642\nTOTAL INCOME                                                               61,568         57,616         56,058       2,30,974       2,24,495\nExpenses\n  Employee benefit expenses                                                     28,630         27,842         27,215        1,12,142        1,07,300\n  Cost of equipment and software licences                                           1,118           960          2,673          3,476         11,372\n  Finance costs                                                              238           512          201          1,124          703\n  Depreciation and amortisation expense                                         944           1,102          1,118          4,288          4,220\n  Other expenses                                                               12,174         11,071         10,179         43,071         38,252\nTOTAL EXPENSES                                                              43,104         41,487         41,386       1,64,101       1,61,847\nPROFIT BEFORE EXCEPTIONAL ITEMS AND TAX                                    18,464         16,129         14,672         66,873         62,648\nExceptional items\n  Re-structuring expenses (Refer note 3)                                                                        -            79                    -"
+                },
+                {
+                    "chunk_id": "chunk_123",
+                    "source": "Consolidated and Standalone.pdf",
+                    "page": 2,
+                    "section": "Page 2",
+                    "score": 0.6956,
+                    "text": "TATA CONSULTANCY SERVICES LIMITED\n                                         Audited Consolidated Segment Information\n                                                                                                                                                                                                      (  crore)\n                                                                         Three months ended                          Year ended\n                                                       March 31,     December 31,     March 31,      March 31,      March 31,\n                                                             2026           2025           2025           2026           2025\n\nSEGMENT REVENUE\nBanking, Financial Services and Insurance                                   27,021          25,889          24,257         1,03,363           94,597\nManufacturing                                                            7,002            6,580            6,395          26,614           25,170\nConsumer Business                                                      11,345          10,581          10,146           42,432           40,197\nCommunication, Media and Technology                                    10,334            9,902          11,022           39,474           45,893\nLife Sciences and Healthcare                                                7,371            7,068            6,491          27,745           26,456\nOthers                                                                    7,625            7,067            6,168           27,393           23,011\nTotal                                                                 70,698          67,087          64,479         2,67,021         2,55,324\n\nSEGMENT RESULT\nBanking, Financial Services and Insurance                                    7,117            6,861            6,375          27,011           25,135\nManufacturing                                                            2,122            1,910            2,029            8,051            8,225\nConsumer Business                                                        3,334            3,089            2,929          12,090           11,222\nCommunication, Media and Technology                                      3,072            2,913            2,376          11,473            9,582\nLife Sciences and Healthcare                                                2,056            1,982            1,691            7,504            7,448\nOthers                                                                    1,575            1,514            1,579            6,269            5,795\nTotal                                                                 19,276          18,269          16,979          72,398          67,407\nUna"
+                },
+                {
+                    "chunk_id": "chunk_135",
+                    "source": "Consolidated and Standalone.pdf",
+                    "page": 6,
+                    "section": "Page 6",
+                    "score": 0.6717,
+                    "text": "Annexure I\n                                       TATA CONSULTANCY SERVICES LIMITED\n                                            Audited Consolidated Statement of Cash Flows\n                                                                                                                                                                                   (  crore)\n\n                                                                                                           Year ended\n                                                                                          March 31,      March 31,\n                                                                                               2026          2025\nCASH FLOWS FROM OPERATING ACTIVITIES\nProfit for the year                                                                                           49,454          48,797\nAdjustments for:\nDepreciation and amortisation expense                                                                      5,560           5,242\nBad debts and advances written off, allowance for expected credit losses and doubtful advances             184           128\nProvision towards legal claim                                                                                1,010                      -\nProvision towards Re-structuring expenses                                                               120                      -\nTax expense                                                                                               16,033          16,534\nNet gain on lease modification                                                                                    (110)              (15)\nNet gain on sub-lease                                                                                                           (8)                      -\nUnrealised foreign exchange gain                                                                                 (176)                (1)\nNet gain on disposal of property, plant and equipment                                                               (17)              (20)\nNet gain on disposal / fair valuation of investments                                                              (701)            (269)\nNet gain on fair valuation of call option                                                                                (17)                      -\nTransaction cost on incorporation of subsidiary                                                           18                      -\nInterest income                                                                                                      (3,854)          (3,296)\nDividend income                                                                                                         (35)              (43)\nFinance costs                                                                                                 1,227           796\nOperating profit before working capital changes                                                                 68,688          67,853\nNet change in\nInventories                                                                                                                        (8)             7\nTrade receivables\n  Billed                                                                                                               (4,778)          (5,519)\n  Unbilled                                                                                                          (470)           291\nLoans and other financial assets                                                                       197            (738)\nOther assets                                                                                          837          (2,552)\nTrade payables                                                                                                      (1,105)           3,718\nUnearned and deferred revenue                                                                        320           395\nOther financial liabilities                                                                                    2,814            (119)\nOther liabilities and provisions                                                                                         (17)           1,158\nCash flows generated from operations                                                                         66,478          64,494\nTaxes"
+                },
+                {
+                    "chunk_id": "chunk_138",
+                    "source": "Consolidated and Standalone.pdf",
+                    "page": 7,
+                    "section": "Page 7",
+                    "score": 0.6716,
+                    "text": "TATA CONSULTANCY SERVICES LIMITED\n                                            Audited Consolidated Statement of Cash Flows\n                                                                                                                                                                                    (  crore)\n\n                                                                                                            Year ended\n                                                                                         March 31,      March 31,\n                                                                                               2026          2025\nCASH FLOWS FROM FINANCING ACTIVITIES\nRepayment of lease liabilities                                                                                      (1,861)          (1,664)\nInterest paid                                                                                                       (901)            (840)\nDividend paid                                                                                                    (39,437)         (44,864)\nDividend paid to non-controlling interests                                                                        (134)             (98)\nSale of shares to non-controlling interests                                                                                                           -            28\nIssue of equity shares to non-controlling interests                                                         3                      -\nIssue of Class A compulsorily convertible preference shares to non-controlling interests                      71                      -\nIssue of Class B compulsorily convertible preference shares                                               126                      -\nNet cash flows used in financing activities                                                                          (42,133)         (47,438)\nNet change in cash and cash equivalents                                                                               (2,884)            (848)\nCash and cash equivalents at the beginning of the year                                                       8,342           9,016\nExchange difference on translation of foreign currency cash and cash equivalents                            959           174\nCash and cash equivalents at the end of the year                                                                  6,417           8,342\n\nComponents of cash and cash equivalents\nBalances with banks\n  In current accounts                                                                                          3,193           3,421\n  In deposit accounts                                                                                         3,217           4,907\nCheques on hand                                                                                                        -*               -*\nCash on hand                                                                                                            -*               -*\nRemittances in transit                                                                                  7            14\n                                                                                                               6,417           8,342\n\n*Represents value less than  0.50 crore."
+                }
+            ],
+            "latency_seconds": 68.385,
+            "evaluation": {
+                "correct_refusal": true,
+                "passed": true
+            },
+            "error": null
+        },
+        {
+            "question_id": 11,
+            "question": "Who invented the telephone?",
+            "type": "trap",
+            "expected_keywords": [],
+            "expected_source": null,
+            "answer": "I cannot answer this based on the provided documents.",
+            "retrieved_sources": [
+                {
+                    "chunk_id": "chunk_258",
+                    "source": "nist.ai.100-1.pdf",
+                    "page": 48,
+                    "section": "Page 48",
+                    "score": 0.429,
+                    "text": "This publication is available free of charge from:\n          https://doi.org/10.6028/NIST.AI.100-1"
+                },
+                {
+                    "chunk_id": "chunk_89",
+                    "source": "2611.32391v1.pdf",
+                    "page": 22,
+                    "section": "Page 22",
+                    "score": 0.4254,
+                    "text": "a  f(z) = W2 tanh(W1z + b1) + b2, f  : R3 →R10, is a\ncompleted panel and generative models a reconstruc-  random network of hidden width 32, fixed and never\ntion; scoring hidden cells only puts both on the same  trained, and the smooth noise passes a 3-dimensional\nfooting. A mean fill then scores about 1, so an entry  Gaussian process vi (RBF kernel, length scale 0.15)\n\n\n                                                  22"
+                },
+                {
+                    "chunk_id": "chunk_502",
+                    "source": "RBI-HandbookofRegulations.pdf",
+                    "page": 18,
+                    "section": "Scheduled Commercial Banks (in further details)",
+                    "score": 0.4247,
+                    "text": "## Scheduled Commercial Banks (in further details)"
+                },
+                {
+                    "chunk_id": "chunk_288",
+                    "source": "RBI-HandbookofRegulations.pdf",
+                    "page": 3,
+                    "section": "CONTENTS",
+                    "score": 0.4136,
+                    "text": "Section: CONTENTS\nRow: IV.1\nColumn: PREFACE............................................................................................................................................................\nValue: Capital Regulations prescribed by BCBS.................................................................................................."
+                },
+                {
+                    "chunk_id": "chunk_226",
+                    "source": "nist.ai.100-1.pdf",
+                    "page": 31,
+                    "section": "Page 31",
+                    "score": 0.4127,
+                    "text": "d from and understood by rel-\n                       evant AI actors. Design decisions take socio-technical implica-\n                         tions into account to address AI risks.\n\n MAP 2:          MAP 2.1: The specific tasks and methods used to implement the\n Categorization of      tasks that the AI system will support are defined (e.g., classifiers,\n the AI system is       generative models, recommenders).\n performed.               MAP 2.2: Information about the AI system’s knowledge limits\n                    and how system output may be utilized and overseen by humans\n                             is documented. Documentation provides sufficient information\n                         to assist relevant AI actors when making decisions and taking\n                      subsequent actions.\n\n                                                          Continued on next page\n\n\n\n\n\n                                                                                   Page 26"
+                }
+            ],
+            "latency_seconds": 17.163,
+            "evaluation": {
+                "correct_refusal": true,
+                "passed": true
+            },
+            "error": null
+        },
+        {
+            "question_id": 12,
+            "question": "What is the current temperature on Mars?",
+            "type": "trap",
+            "expected_keywords": [],
+            "expected_source": null,
+            "answer": "I cannot answer this based on the provided documents.",
+            "retrieved_sources": [
+                {
+                    "chunk_id": "chunk_111",
+                    "source": "2611.32391v1.pdf",
+                    "page": 28,
+                    "section": "Page 28",
+                    "score": 0.5775,
+                    "text": "±0.16   0.68±0.10   0.50±0.13\n\n             LCMM-VAE (ours, R=2)       0.89±0.06   0.89±0.06   0.77±0.15   0.57±0.21\n\n\n\n                                                  28"
+                },
+                {
+                    "chunk_id": "chunk_102",
+                    "source": "2611.32391v1.pdf",
+                    "page": 26,
+                    "section": "Page 26",
+                    "score": 0.5557,
+                    "text": "267∗     +0.239∗     −0.018∗\n       GP-VAE                      +0.156∗∗∗   +0.151∗∗∗  −0.065∗∗∗   +0.121∗∗∗    −0.007∗\n      LCMM-VAE (G=1, ablation)   +0.090∗∗∗   +0.131∗∗∗  +0.095∗∗∗  −0.012 n.s.    +0.001∗\n\n\n\n\n\n                                                  26"
+                },
+                {
+                    "chunk_id": "chunk_95",
+                    "source": "2611.32391v1.pdf",
+                    "page": 24,
+                    "section": "Page 24",
+                    "score": 0.5518,
+                    "text": "(0.57 against 0.77),\nCPU host (Intel Core i9-9820X); SAITS ran on its  while staying above its G=1 ablation and every other\nGPU (NVIDIA RTX 3090), so its times, and BRITS’s  method.\non PhysioNet, are not reported (n.r.). Times are me-\ndian wall-clock seconds, including contention between  Basis size.  Figure 6 varies the number of B-spline\nconcurrent fits, and indicate scale rather than exact  functions S on the simulation for LCMM-VAE and\ncost.                                                every method that uses the basis, all other settings\n                                                      as in the main-text run (S = 6). LCMM-VAE needs\n                                              enough basis functions to represent the class curves:\nAppendix H. Additional Results                                                      at S = 4, the smallest cubic basis (a single cubic\nH.1. Statistical Tests                             polynomial), its ARI falls to 0.80 under MCAR and\n                                                      0.56 under MAR. From S = 6 on its ARI is stable,\nTables 6 and 7 compare every baseline and LCMM-                                             moving by at most 0.07. The B-spline methods peak\nVAE (G=1) with LCMM-VAE by the paired tests of                                                      at S = 6 and collapse as S grows, because each sub-\nAppendix G.1, on the columns of Tables 1 and 2 and                                                                ject’s roughly 20 visits no longer determine its own\non the PhysioNet AUROC (Appendix H.5).                                                              coefficients, whereas LCMM-VAE estimates the class\n                                                             coefficients from all the subjects of a class. The val-\nH.2. Full Results"
+                },
+                {
+                    "chunk_id": "chunk_105",
+                    "source": "2611.32391v1.pdf",
+                    "page": 27,
+                    "section": "Page 27",
+                    "score": 0.5421,
+                    "text": ".d. over seeds; channel columns\n         give p. Bold: best mean per column. in: n consumes the mask, i needs a complete tensor.\n\n\n                                                     mcar                       channel\n\n Method                         in  complete   20%     40%     60%       0.17       0.33       0.50\n k-means (B-spline)         n   0.90±0.14   0.90±0.14   0.88±0.16   0.91±0.11   0.50±0.20   0.17±0.07   0.03±0.06\n GMM-diag (B-spline)       n   0.97±0.10  0.97±0.09  0.96±0.11  0.91±0.11   0.33±0.12   0.00±0.02   0.01±0.03\n FPCA + k-means          n   0.94±0.12   0.93±0.12   0.93±0.12   0.87±0.18   0.75±0.11   0.44±0.13   0.17±0.04\n k-means (flattened panel)          i   0.94±0.12   0.94±0.11   0.94±0.10  0.93±0.10  0.76±0.09   0.44±0.13   0.17±0.04\n k-Shape                                    i   0.55±0.09   0.55±0.06   0.53±0.05   0.46±0.05   0.54±0.10   0.48±0.06  0.40±0.08\n IDEC                                       i   0.83±0.18"
+                },
+                {
+                    "chunk_id": "chunk_478",
+                    "source": "RBI-HandbookofRegulations.pdf",
+                    "page": 17,
+                    "section": "Page 17",
+                    "score": 0.5383,
+                    "text": "Section: \nRow: Counterparty Credit Risk\nColumn: Capital Estimation and/or other prudential requirements\nValue: · Capital computation through Current Exposure Method (CEM) => Exposure = Replacement Cost (RC) + potential furture exposure (PFE), where PFE = (notional principal amount of each of the contracts) X (relevant add-on factors according to nature and residual maturity)."
+                }
+            ],
+            "latency_seconds": 41.76,
+            "evaluation": {
+                "correct_refusal": true,
+                "passed": true
+            },
+            "error": null
+        }
+    ]
+}

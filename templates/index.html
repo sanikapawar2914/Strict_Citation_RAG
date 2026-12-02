@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strict-Citation Knowledge Assistant</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; background: #f1f5f9; color: #1e293b; font: 16px/1.6 system-ui, sans-serif; }
+header { background: #142b49; color: white; padding: 38px 24px; }
+.wrap { max-width: 900px; margin: auto; }
+h1 { font-size: clamp(24px,4vw,34px); margin: 0; line-height: 1.25; }
+header p { color: #cbd5e1; margin: 8px 0; }
+.tag { display: inline-block; border: 1px solid #64748b; border-radius: 20px; padding: 3px 12px; font-size: 13px; margin: 8px 4px 0 0; }
+main { padding: 28px 16px; }
+.panel { background: white; border: 1px solid #dbe3ed; border-radius: 14px; padding: 26px; margin-bottom: 20px; box-shadow: 0 4px 18px #142b4908; }
+h2 { font-size: 20px; margin: 0 0 12px; }
+label { display: block; font-weight: 600; margin-bottom: 8px; }
+textarea { width: 100%; min-height: 110px; padding: 14px; border: 1px solid #94a3b8; border-radius: 8px; resize: vertical; font: inherit; }
+textarea:focus { outline: 2px solid #2563eb; outline-offset: 2px; }
+button { font: inherit; cursor: pointer; border-radius: 8px; padding: 10px 18px; }
+.primary { background: #1d4ed8; color: white; border: 0; font-weight: 600; }
+.primary:disabled { opacity: .65; cursor: wait; }
+.example { background: #f8fafc; border: 1px solid #cbd5e1; color: #334155; text-align: left; margin: 4px 4px 4px 0; font-size: 13px; }
+.actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 12px; }
+.muted { color: #64748b; font-size: 14px; }
+#answer { white-space: pre-wrap; overflow-wrap: anywhere; }
+#result { border-left: 4px solid #2563eb; }
+#error { color: #991b1b; overflow-wrap: anywhere; }
+footer { text-align: center; padding: 0 16px 24px; }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>Strict-Citation Knowledge Assistant</h1>
+<p>Document-grounded question answering</p>
+<span class="tag">Ollama · Llama 3</span><span class="tag">ChromaDB</span><span class="tag">BGE embeddings</span>
+</div></header>
+<main class="wrap">
+<section class="panel">
+<h2>Ask your documents</h2>
+<form id="question-form">
+<label for="question">Your question</label>
+<textarea id="question" name="question" placeholder="Enter a question about the provided documents..." required></textarea>
+<div class="actions"><button class="primary" id="submit" type="submit">Generate answer</button><span id="loading" role="status" hidden>Retrieving evidence and generating answer… This may take a few minutes.</span></div>
+</form>
+<p class="muted">Try an example:</p>
+<button class="example" type="button">What are the four core functions of NIST AI RMF?</button>
+<button class="example" type="button">What is the minimum paid-up capital required for Universal Banks?</button>
+<button class="example" type="button">Who invented the telephone?</button>
+</section>
+<section class="panel" id="result" aria-live="polite" hidden>
+<h2>Generated answer</h2>
+<div id="answer"></div>
+<p class="muted" id="latency"></p>
+</section>
+<section class="panel" id="error" role="alert" hidden></section>
+</main>
+<footer class="muted">Answers are restricted to the provided documents. Citations should be verified against their sources.</footer>
+<script>
+const form = document.getElementById('question-form');
+const question = document.getElementById('question');
+const submit = document.getElementById('submit');
+const loading = document.getElementById('loading');
+const result = document.getElementById('result');
+const error = document.getElementById('error');
+document.querySelectorAll('.example').forEach(button => {
+  button.addEventListener('click', () => { question.value = button.textContent; question.focus(); });
+});
+form.addEventListener('submit', async event => {
+  event.preventDefault();
+  if (!question.value.trim() || submit.disabled) return;
+  submit.disabled = true;
+  loading.hidden = false;
+  result.hidden = true;
+  error.hidden = true;
+  try {
+    const response = await fetch('/ask', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({question: question.value.trim()})
+    });
+    const data = await response.json();
+    if (!response.ok || data.error) throw new Error(data.error || 'Request failed.');
+    document.getElementById('answer').textContent = data.answer;
+    document.getElementById('latency').textContent = 'Response time: ' + Number(data.latency).toFixed(3) + ' seconds';
+    result.hidden = false;
+  } catch (err) {
+    error.textContent = 'Unable to generate an answer: ' + err.message;
+    error.hidden = false;
+  } finally {
+    submit.disabled = false;
+    loading.hidden = true;
+  }
+});
+</script>
+</body>
+</html>
